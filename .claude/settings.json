@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git *)",
+      "Bash(gh api *)",
+      "Bash(python3 *)",
+      "Bash(node *)",
+      "Bash(sleep *)",
+      "Bash(timeout *)",
+      "Bash(curl *)",
+      "Bash(cd *)",
+      "Bash(ls *)",
+      "Bash(cat *)",
+      "Bash(head *)",
+      "Bash(tail *)",
+      "Bash(grep *)",
+      "Bash(sed *)",
+      "Bash(wc *)",
+      "Bash(date *)",
+      "Bash(mkdir *)",
+      "Bash(cp *)",
+      "Bash(command -v *)",
+      "Read(//root/.claude/uploads/**)",
+      "Read(//tmp/claude-0/**)",
+      "Edit(//home/user/1/**)",
+      "Edit(//tmp/claude-0/**)"
+    ]
+  }
+}
